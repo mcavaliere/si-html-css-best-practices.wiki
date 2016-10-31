@@ -18,7 +18,8 @@ This is a rough list of things that are important for HTML and CSS best practice
     - iOS & Android simulators
     - crossbrowsertesting.com, browserstack.com, etc
 
-### CSS Concepts
+### Essential CSS Concepts
+- [Media Queries](https://code.tutsplus.com/tutorials/quick-tip-a-crash-course-in-css-media-queries--net-14531) (for Responsiveness)
 - [Positioning](https://css-tricks.com/almanac/properties/p/position/)
 - [Floats](https://css-tricks.com/all-about-floats/)
 - [Display types](https://css-tricks.com/almanac/properties/d/display/)
