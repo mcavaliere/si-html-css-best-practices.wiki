@@ -41,7 +41,7 @@
 - Use classes often, IDs rarely, tags where applicable
     - Classes for reuse
     - Tags for things that should be sitewide
-    - DRY principle: Dont Repeat Yourself
+    - DRY principle: Don't Repeat Yourself
 - Using Multiple classes to isolate behavior
 - Concepts
     - Positioning - fixed, absolute, relative, static
