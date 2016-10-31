@@ -59,13 +59,3 @@ This is a rough list of things that are important for HTML and CSS best practice
 - Using Multiple classes to isolate behavior
 
 
-
-### Learning Methods
-- Pop the hood - Inspect & Dissect
-- Learn SASS and/or LESS
-    - Drill & Practice
-        - CodePen
-        - Chrome Debugger
-    - Learn frameworks - GRIDS
-        - Bootstrap
-        - Compass
