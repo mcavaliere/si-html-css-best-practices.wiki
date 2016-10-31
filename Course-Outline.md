@@ -28,13 +28,13 @@
 ### CSS Best Practices
 
 - Don't use the `<style>` tag.
-    - DO Keep CSS in an external file (using <link>)
-- Use a unique <body class="...">
+    - DO Keep CSS in an external file (using `<link>`)
+- Use a unique `<body class="...">`
 - Responsiveness
     - Media queries
     - Percentage widths
     - Small # of breakpoints
-- !important is evil!
+- `!important` is evil!
 - Use properties that all browsers support
     - caniuse.com
     - proprietary styles
