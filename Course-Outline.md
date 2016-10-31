@@ -47,12 +47,14 @@ More resources for the class can be found in [the course CodePen](http://codepen
     - Tags for things that should be sitewide
     - DRY principle: Don't Repeat Yourself
 - Using Multiple classes to isolate behavior
-- Concepts
-    - Positioning - fixed, absolute, relative, static
-    - Floats
-    - Display types
-    - Animation
-    - Flexbox
+
+
+### CSS Concepts
+    - [Positioning](https://css-tricks.com/almanac/properties/p/position/)
+    - [Floats](https://css-tricks.com/all-about-floats/)
+    - [Display types](https://css-tricks.com/almanac/properties/d/display/)
+    - [Transitions](https://css-tricks.com/almanac/properties/t/transition/) (simple animation)
+    - [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 - Learning & Improving
     - Learn SASS and/or LESS
