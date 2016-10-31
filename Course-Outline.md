@@ -16,6 +16,7 @@
     - crossbrowsertesting.com, browserstack.com, etc
 
 ### HTML Best Practices
+
 - Use markup based on meaning
     - What does this information mean?
         - Pick the tag(s) that match most closely
@@ -47,6 +48,7 @@
     - Display types
     - Animation
     - Flexbox
+
 - Learning & Improving
     - Learn SASS and/or LESS
     - Pop the hood - Inspect & Dissect
