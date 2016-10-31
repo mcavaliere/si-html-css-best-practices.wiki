@@ -18,7 +18,7 @@ This is a rough list of things that are important for HTML and CSS best practice
 - Test Often
     - Install Chrome, Firefox, Safari
     - iOS & Android simulators
-    - crossbrowsertesting.com, browserstack.com, etc
+    - [crossbrowsertesting.com](crossbrowsertesting.com), [browserstack.com](browserstack.com), etc
 
 ### Essential CSS Concepts
 - [Media Queries](https://code.tutsplus.com/tutorials/quick-tip-a-crash-course-in-css-media-queries--net-14531) (for Responsiveness)
