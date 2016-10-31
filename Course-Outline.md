@@ -7,6 +7,8 @@ This is a rough list of things that are important for HTML and CSS best practice
 ***
 
 ### General Best Practices
+- Practice & play
+- Ask a mentor
 - Sketch things in CodePen
 - Inspect & play with Chrome Debugger
     - (Every browser has a debugger)
