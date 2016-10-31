@@ -27,7 +27,7 @@
 
 ### CSS Best Practices
 
-- Don't use the <style> tag.
+- Don't use the `<style>` tag.
     - DO Keep CSS in an external file (using <link>)
 - Use a unique <body class="...">
 - Responsiveness
