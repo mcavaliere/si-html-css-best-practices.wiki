@@ -11,7 +11,7 @@ This is a rough list of things that are important for HTML and CSS best practice
 - Ask a mentor
 - Sketch things in [CodePen](http://codepen.io)
 - Inspect & play with [Chrome Debugger](https://developer.chrome.com/devtools)
-    - (Every browser has a debugger)
+    - (Every browser has a debugger, too)
 - Design for all browsers & devices
     - Mobile-first design
     - Responsive design
