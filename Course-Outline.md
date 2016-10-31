@@ -2,7 +2,7 @@
 
 ### General Best Practices
 
-* Sketch things in CodePen
+    - Sketch things in CodePen
     - Inspect & play with Chrome Debugger
         - (Every browser has a debugger)
     - Design for all browsers & devices
