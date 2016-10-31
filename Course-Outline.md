@@ -2,7 +2,7 @@
 
 This is a rough list of things that are important for HTML and CSS best practices. We may not get to cover all of this in class, but review them and research them individually ongoing. They're all important, and will take practice to understand fully. 
 
-More resources for the class can be found in [the course CodePen](http://codepen.io/mcavaliere/pen/ZpdBLR). 
+**More resources for the class can be found in [the course CodePen](http://codepen.io/mcavaliere/pen/ZpdBLR). **
 
 ### General Best Practices
 
@@ -50,22 +50,15 @@ More resources for the class can be found in [the course CodePen](http://codepen
 
 
 ### CSS Concepts
-    - [Positioning](https://css-tricks.com/almanac/properties/p/position/)
-    - [Floats](https://css-tricks.com/all-about-floats/)
-    - [Display types](https://css-tricks.com/almanac/properties/d/display/)
-    - [Transitions](https://css-tricks.com/almanac/properties/t/transition/) (simple animation)
-    - [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [Positioning](https://css-tricks.com/almanac/properties/p/position/)
+- [Floats](https://css-tricks.com/all-about-floats/)
+- [Display types](https://css-tricks.com/almanac/properties/d/display/)
+- [Transitions](https://css-tricks.com/almanac/properties/t/transition/) (simple animation)
+- [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
-- Learning & Improving
-    - Learn SASS and/or LESS
-    - Pop the hood - Inspect & Dissect
-    - Get better with google
-    - Good places to look
-        - StackOverflow
-        - CSS-Tricks
-        - Net-tuts
-        - Codrops
-        - CodePen.io
+### Learning Methods
+- Pop the hood - Inspect & Dissect
+- Learn SASS and/or LESS
     - Drill & Practice
         - CodePen
         - Chrome Debugger
