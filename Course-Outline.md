@@ -5,7 +5,6 @@ This is a rough list of things that are important for HTML and CSS best practice
 **More resources for the class can be found in [the course CodePen](http://codepen.io/mcavaliere/pen/ZpdBLR). **
 
 ### General Best Practices
-
 - Sketch things in CodePen
 - Inspect & play with Chrome Debugger
     - (Every browser has a debugger)
@@ -18,6 +17,14 @@ This is a rough list of things that are important for HTML and CSS best practice
     - Install Chrome, Firefox, Safari
     - iOS & Android simulators
     - crossbrowsertesting.com, browserstack.com, etc
+
+### CSS Concepts
+- [Positioning](https://css-tricks.com/almanac/properties/p/position/)
+- [Floats](https://css-tricks.com/all-about-floats/)
+- [Display types](https://css-tricks.com/almanac/properties/d/display/)
+- [Transitions](https://css-tricks.com/almanac/properties/t/transition/) (simple animation)
+- [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
 
 ### HTML Best Practices
 
@@ -49,12 +56,6 @@ This is a rough list of things that are important for HTML and CSS best practice
 - Using Multiple classes to isolate behavior
 
 
-### CSS Concepts
-- [Positioning](https://css-tricks.com/almanac/properties/p/position/)
-- [Floats](https://css-tricks.com/all-about-floats/)
-- [Display types](https://css-tricks.com/almanac/properties/d/display/)
-- [Transitions](https://css-tricks.com/almanac/properties/t/transition/) (simple animation)
-- [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 ### Learning Methods
 - Pop the hood - Inspect & Dissect
