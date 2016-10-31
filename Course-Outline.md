@@ -11,44 +11,43 @@
     - Cross-browser support
         - CanIUse.com
 - Test Often
-    - crossbrowsertesting.com, browserstack.com, etc
+    - Install Chrome, Firefox, Safari
     - iOS & Android simulators
+    - crossbrowsertesting.com, browserstack.com, etc
 
-- HTML
-    - Use markup based on meaning
-        - What does this information mean?
+### HTML Best Practices
+- Use markup based on meaning
+    - What does this information mean?
+        - Pick the tag(s) that match most closely
+    - Use semantic tags when possible
+- Don't use the style="..." HTML attribute.
+- Assume content will change! Test with different lengths.
+- Use a boilerplate, but understand how it works.
 
-            - Pick the tag(s) that match most closely
-        - Use semantic tags when possible
-    - Don't use the style="..." HTML attribute.
-    - Assume content will change! Test with different lengths
-    - Use a boilerplate, but understand how it works
-- CSS3
-    - Don't use the <style> tag.
-        - DO Keep CSS in an external file (using <link>)
-    - Use a unique <body class="...">
-    - Responsiveness
-        - Media queries
-        - Percentage widths
-        - Small # of breakpoints
-    - !important is evil!
-    - Cross-browser
-        - caniuse.com
-        - proprietary styles
-    - Style classes often, IDs rarely, tags where applicable
-        - Reuse
-        - DRY
-    - Using Multiple classes to isolate behavior
-    - Concepts
-        - Positioning - fixed, absolute, relative, static
-        - Floats
-        - Display types
-        - Animation
-        - Flexbox
-
-    - Next Steps
-        - Learn SASS and/or LESS
-- Learning & Improving Techniques
+### CSS Best Practices
+- Don't use the <style> tag.
+    - DO Keep CSS in an external file (using <link>)
+- Use a unique <body class="...">
+- Responsiveness
+    - Media queries
+    - Percentage widths
+    - Small # of breakpoints
+- !important is evil!
+- Use properties that all browsers support
+    - caniuse.com
+    - proprietary styles
+- Style classes often, IDs rarely, tags where applicable
+    - Reuse
+    - DRY principle
+- Using Multiple classes to isolate behavior
+- Concepts
+    - Positioning - fixed, absolute, relative, static
+    - Floats
+    - Display types
+    - Animation
+    - Flexbox
+- Learning & Improving
+    - Learn SASS and/or LESS
     - Pop the hood - Inspect & Dissect
     - Get better with google
     - Good places to look
