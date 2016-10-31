@@ -36,11 +36,12 @@
     - Small # of breakpoints
 - `!important` is evil!
 - Use properties that all browsers support
-    - Check [http://caniuse.com](caniuse.com)
+    - Check [caniuse.com](http://caniuse.com)
     - proprietary styles
-- Style classes often, IDs rarely, tags where applicable
-    - Reuse
-    - DRY principle
+- Use classes often, IDs rarely, tags where applicable
+    - Classes for reuse
+    - Tags for things that should be sitewide
+    - DRY principle: Dont Repeat Yourself
 - Using Multiple classes to isolate behavior
 - Concepts
     - Positioning - fixed, absolute, relative, static
