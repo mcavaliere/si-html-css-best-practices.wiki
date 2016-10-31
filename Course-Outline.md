@@ -30,6 +30,7 @@ This is a rough list of things that are important for HTML and CSS best practice
 - [Display types](https://css-tricks.com/almanac/properties/d/display/)
 - [Transitions](https://css-tricks.com/almanac/properties/t/transition/) (simple animation)
 - [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [Centering](https://css-tricks.com/centering-css-complete-guide/)
 
 
 ### HTML Best Practices
