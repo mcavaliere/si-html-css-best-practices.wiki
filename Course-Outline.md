@@ -13,6 +13,7 @@ This is a rough list of things that are important for HTML and CSS best practice
 - Inspect & play with Chrome Debugger
     - (Every browser has a debugger)
 - Design for all browsers & devices
+    - Mobile-first design
     - Responsive design
         - Plan for common device sizes
     - Cross-browser support
