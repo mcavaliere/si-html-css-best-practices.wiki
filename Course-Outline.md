@@ -40,8 +40,7 @@ This is a rough list of things that are important for HTML and CSS best practice
         - Pick the tag(s) that match most closely
     - Use semantic tags when possible
 - Don't use the style="..." HTML attribute.
-- Assume content will change! Test with different lengths.
-- Use a boilerplate, but understand how it works.
+- Assume content will change! Test with different lengths/orientations.
 
 ### CSS Best Practices
 
