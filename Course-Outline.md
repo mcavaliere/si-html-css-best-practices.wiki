@@ -32,11 +32,11 @@
 - Use a unique `<body class="...">`
 - Responsiveness
     - Media queries
-    - Percentage widths
+    - Percentage widths (where applicable)
     - Small # of breakpoints
 - `!important` is evil!
 - Use properties that all browsers support
-    - caniuse.com
+    - Check [http://caniuse.com](caniuse.com)
     - proprietary styles
 - Style classes often, IDs rarely, tags where applicable
     - Reuse
