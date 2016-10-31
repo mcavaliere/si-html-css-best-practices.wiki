@@ -2,17 +2,18 @@
 
 ### General Best Practices
 
-    - Sketch things in CodePen
-    - Inspect & play with Chrome Debugger
-        - (Every browser has a debugger)
-    - Design for all browsers & devices
-        - Responsive design
-            - Plan for common device sizes
-        - Cross-browser support
-            - CanIUse.com
-    - Test Often
-        - crossbrowsertesting.com, browserstack.com, etc
-        - iOS & Android simulators
+- Sketch things in CodePen
+- Inspect & play with Chrome Debugger
+    - (Every browser has a debugger)
+- Design for all browsers & devices
+    - Responsive design
+        - Plan for common device sizes
+    - Cross-browser support
+        - CanIUse.com
+- Test Often
+    - crossbrowsertesting.com, browserstack.com, etc
+    - iOS & Android simulators
+
 - HTML
     - Use markup based on meaning
         - What does this information mean?
